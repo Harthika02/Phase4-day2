@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Day2</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+   <h1>Employee Performance Management System</h1>
+<div class="container">
+   <div class="form">
+        <div class="inputsection">
+            <input type="text" id="name" placeholder="Enter your name">
+            <input type="text" id="role" placeholder="job role">
+            <input type="number" id="salary" placeholder="salary">
+            <br> <br>
+            <button class="add-btn" onclick="addEmployee()">Add Employee</button>
+            <button class="remove-btn" onclick="removeEmployee()">Remove Empolyee</button>
+         </div>
+   </div>
+    
+       <br>
+       <div class="stats" id="employeeList">
+       </div>
+</div>
+    <script src="script.js"></script>
+     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</body>
+</html>
